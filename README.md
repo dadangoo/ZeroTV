@@ -32,6 +32,22 @@ ZeroTV 公开版提供两种安装包，桌面显示名称均为 **ZeroTV**，�
 
 ---
 
+## 界面预览
+
+> 以下为手机横屏实机截图（电视大屏采用同源交互界面，局部私有源名与分类标签已做模糊脱敏）。
+
+| 直播频道列表与分组抽屉 | 4K HDR 直播控制栏与实时 HUD |
+| :---: | :---: |
+| ![直播频道列表](docs/screenshots/01-live-channels.jpg) | ![直播底部控制栏](docs/screenshots/02-live-controls.jpg) |
+| **AI 实时双语字幕（苹果毛玻璃）** | **音画融合伴音同步** |
+| ![AI 实时双语字幕](docs/screenshots/03-ai-subtitle.jpg) | ![音画融合同步](docs/screenshots/04-audio-fusion.jpg) |
+| **媒体与编码诊断抽屉** | **AI 实时字幕配置** |
+| ![媒体与编码诊断抽屉](docs/screenshots/05-media-info.jpg) | ![AI 实时字幕设置](docs/screenshots/06-ai-settings.jpg) |
+| **Emby / Jellyfin 点播海报墙** | **点播播放与多音轨控制** |
+| ![Emby 点播海报墙](docs/screenshots/07-vod-home.jpg) | ![点播播放界面](docs/screenshots/08-vod-player.jpg) |
+
+---
+
 ## 核心功能
 
 ### 1. 电视直播播放器
