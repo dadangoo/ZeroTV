@@ -1,28 +1,28 @@
 {
-  "version": "1.1.8",
-  "tag": "v1.1.8",
-  "published_at": "2026-12-28T00:00:00Z",
-  "notes": "ZeroTV v1.1.8 首个公开发布版本：支持直播多源容错与音画融合、Emby/Jellyfin 点播（Player 版）、AI 实时双语字幕（百炼 WS / 硅基免费 / 自建 HTTP）、局域网扫码配置台、JS 直播源插件以及应用内 GitHub Release 自动更新。",
+  "version": "1.1.9",
+  "tag": "v1.1.9",
+  "published_at": "2026-12-29T07:00:00Z",
+  "notes": "ZeroTV v1.1.9：新增 Emby/Jellyfin 多版本解析与视轨切换（保留进度无缝重连）、杜比视界 Profile 7/8.1 HDR10 安全回退与 Profile 5 避坑提示、点播底部栏精简与手机端右侧滑出选集抽屉、修复状态栏画质徽标显示，并新增 Emby 自定义 UA 快捷预设。",
   "assets": {
     "player-arm64-v8a": {
-      "name": "ZeroTV-player-1.1.8-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.8/ZeroTV-player-1.1.8-arm64-v8a-release.apk",
-      "size": 14451001
+      "name": "ZeroTV-player-1.1.9-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.9/ZeroTV-player-1.1.9-arm64-v8a-release.apk",
+      "size": 14467385
     },
     "player-armeabi-v7a": {
-      "name": "ZeroTV-player-1.1.8-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.8/ZeroTV-player-1.1.8-armeabi-v7a-release.apk",
-      "size": 13971897
+      "name": "ZeroTV-player-1.1.9-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.9/ZeroTV-player-1.1.9-armeabi-v7a-release.apk",
+      "size": 13988281
     },
     "live-arm64-v8a": {
-      "name": "ZeroTV-live-1.1.8-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.8/ZeroTV-live-1.1.8-arm64-v8a-release.apk",
-      "size": 14113293
+      "name": "ZeroTV-live-1.1.9-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.9/ZeroTV-live-1.1.9-arm64-v8a-release.apk",
+      "size": 14113289
     },
     "live-armeabi-v7a": {
-      "name": "ZeroTV-live-1.1.8-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.8/ZeroTV-live-1.1.8-armeabi-v7a-release.apk",
-      "size": 13634189
+      "name": "ZeroTV-live-1.1.9-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.9/ZeroTV-live-1.1.9-armeabi-v7a-release.apk",
+      "size": 13634185
     }
   }
 }
