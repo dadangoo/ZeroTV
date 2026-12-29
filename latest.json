@@ -1,31 +1,31 @@
 {
-  "version": "1.1.10",
-  "tag": "v1.1.10",
-  "published_at": "2026-12-29T12:58:00Z",
-  "notes": "ZeroTV v1.1.10：优化订阅源管理与添加页交互、修复 AI 字幕自定义配置丢失并独立硅基双 Key、优化 Emby/Jellyfin 默认 HTTPS 与 UA 预设、补齐配置台选中态并修复手机端弹窗误触。",
+  "version": "1.1.11",
+  "tag": "v1.1.11",
+  "published_at": "2026-12-29T14:33:58Z",
+  "notes": "ZeroTV v1.1.11：重构应用内更新测速与容灾切线机制，支持本地已下载安装包复用与更新日志完整展示；点播首页新增版本更新入口与原地升级弹窗，优化窄屏排版并修复收藏页焦点样式。",
   "notes_by_edition": {
-    "player": "1. 订阅源管理与添加优化：统一标题与总频道数显示、进入自动定位当前源、编辑页新增「设为当前」；M3U 与 JS 共用推送二维码，手机端隐藏二维码\n2. AI 实时字幕修复：修复自定义 ASR/翻译切换丢失与配置串写，硅基 ASR 与翻译 API Key 独立设置\n3. 点播 Emby/Jellyfin 优化：新建默认使用 HTTPS、固定 UA 预设标签并支持「默认(ZeroTV)」，统一方案卡片选中高亮色\n4. 手机配置台与弹窗修复：补齐 UA 与台标模板选中高亮、修复代理开关排版，并修复手机端弹窗点击穿透误触",
-    "live": "1. 订阅源管理与添加优化：统一标题与总频道数显示、进入自动定位当前源、编辑页新增「设为当前」；M3U 与 JS 共用推送二维码，手机端隐藏二维码\n2. AI 实时字幕修复：修复自定义 ASR/翻译切换丢失与配置串写，硅基 ASR 与翻译 API Key 独立设置\n3. 手机配置台与弹窗修复：补齐 UA 与台标模板选中高亮、修复代理开关排版，并修复手机端弹窗点击穿透误触"
+    "player": "1. 更新检测与下载加速重构：升级多节点实际吞吐测速与低速/超时自动切线，实时显示下载速率；支持启动检测异常自动补测与切回前台周期复检\n2. 安装包复用与日志展示优化：支持复用本地已校验安装包避免重复下载，抑制重复更新提示；更新日志完整展示不再截断\n3. 点播更新入口与交互修复：首页顶栏新增「新版」入口，支持弹窗翻阅完整日志并原地下载升级；优化窄屏顶栏排版，修复「我的收藏」返回按钮获焦样式",
+    "live": "1. 更新检测与下载加速重构：升级多节点实际吞吐测速与低速/超时自动切线，实时显示下载速率；支持启动检测异常自动补测与切回前台周期复检\n2. 安装包复用与日志展示优化：支持复用本地已校验安装包避免重复下载，抑制重复更新提示；更新日志完整展示不再截断"
   },
   "assets": {
     "player-arm64-v8a": {
-      "name": "ZeroTV-player-1.1.10-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.10/ZeroTV-player-1.1.10-arm64-v8a-release.apk",
+      "name": "ZeroTV-player-1.1.11-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.11/ZeroTV-player-1.1.11-arm64-v8a-release.apk",
       "size": 14483761
     },
     "player-armeabi-v7a": {
-      "name": "ZeroTV-player-1.1.10-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.10/ZeroTV-player-1.1.10-armeabi-v7a-release.apk",
+      "name": "ZeroTV-player-1.1.11-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.11/ZeroTV-player-1.1.11-armeabi-v7a-release.apk",
       "size": 14004657
     },
     "live-arm64-v8a": {
-      "name": "ZeroTV-live-1.1.10-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.10/ZeroTV-live-1.1.10-arm64-v8a-release.apk",
+      "name": "ZeroTV-live-1.1.11-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.11/ZeroTV-live-1.1.11-arm64-v8a-release.apk",
       "size": 14129669
     },
     "live-armeabi-v7a": {
-      "name": "ZeroTV-live-1.1.10-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.10/ZeroTV-live-1.1.10-armeabi-v7a-release.apk",
+      "name": "ZeroTV-live-1.1.11-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.11/ZeroTV-live-1.1.11-armeabi-v7a-release.apk",
       "size": 13650565
     }
   }
