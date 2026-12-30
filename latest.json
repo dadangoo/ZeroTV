@@ -1,32 +1,32 @@
 {
-  "version": "1.1.13",
-  "tag": "v1.1.13",
-  "published_at": "2026-12-30T08:17:38Z",
-  "notes": "ZeroTV v1.1.13：新增播放态长按确认键唤出菜单与设置键适配，兼容无菜单键的 Google TV 遥控器；最低系统要求降至 Android 6.0；优化 Gemini 实时同传提前量攒句与上屏节奏，改进更新检测防旧缓存机制并收小点播首页更新提醒胶囊。",
+  "version": "1.1.14",
+  "tag": "v1.1.14",
+  "published_at": "2026-12-30T11:32:09Z",
+  "notes": "ZeroTV v1.1.14：支持本地 M3U/TXT 订阅文件导入、替换、下载原文件与收藏导出，优化添加订阅源双模式交互；修复 Android 6.0/7.0 播放闪退与幽灵收藏问题；全面按需优化多线程与缓冲策略，改善老款 Google TV 4K 播放流畅度。",
   "notes_by_edition": {
-    "player": "1. Google TV 遥控器与老系统适配：直播播放态新增「长按确认键 (OK)」唤出底部控制栏并兼容设置键 (Settings)，适配无菜单键的 Google TV 遥控器；最低系统要求降至 Android 6.0（API 23），覆盖更多老电视与盒子\n2. Gemini 实时同传与更新检测优化：基于提前量余量优化缓冲区攒句、校准开口时间戳并过滤孤立单字虚词尾片，显著减少人名与整句被切碎；更新检测区分权威源与缓存镜像，防止旧缓存误判锁死冷却\n3. 点播首页更新提醒优化：将搜索右侧的「新版」提醒收小为轻量化迷你胶囊，清晰区分未获焦与获焦样式",
-    "live": "1. Google TV 遥控器与老系统适配：直播播放态新增「长按确认键 (OK)」唤出底部控制栏并兼容设置键 (Settings)，适配无菜单键的 Google TV 遥控器；最低系统要求降至 Android 6.0（API 23），覆盖更多老电视与盒子\n2. Gemini 实时同传与更新检测优化：基于提前量余量优化缓冲区攒句、校准开口时间戳并过滤孤立单字虚词尾片，显著减少人名与整句被切碎；更新检测区分权威源与缓存镜像，防止旧缓存误判锁死冷却"
+    "player": "1. 本地订阅文件导入与导出增强：支持 .m3u/.m3u8/.txt 本地播放列表导入与覆盖替换（兼容 UTF-8/GB18030）；应用内重构为「订阅链接 / 本地文件」双模式（手机端支持剪贴板读取）；手机配置台新增下载原文件、导出我的收藏 (.m3u) 及二维码弹窗连接状态同步\n2. Android 6.0 / 7.0 兼容性修复：修复老系统添加播放列表进入播放时因高版本 Java API 引发的闪退，并隔离 PixelCopy 调用\n3. 老款电视 4K 与多线程按需优化：音频能量对齐处理器与伴音/AI 提前量播放器改为按需开启与释放；按内存收敛主播放器缓冲上限（24/36 MB），消除全屏每秒无效重组，提升老款 Google TV 4K 播放流畅度\n4. 幽灵收藏修复：修复旧版收藏键未清理及备份恢复回写导致新导入频道误判已收藏的问题",
+    "live": "1. 本地订阅文件导入与导出增强：支持 .m3u/.m3u8/.txt 本地播放列表导入与覆盖替换（兼容 UTF-8/GB18030）；应用内重构为「订阅链接 / 本地文件」双模式（手机端支持剪贴板读取）；手机配置台新增下载原文件、导出我的收藏 (.m3u) 及二维码弹窗连接状态同步\n2. Android 6.0 / 7.0 兼容性修复：修复老系统添加播放列表进入播放时因高版本 Java API 引发的闪退，并隔离 PixelCopy 调用\n3. 老款电视 4K 与多线程按需优化：音频能量对齐处理器与伴音/AI 提前量播放器改为按需开启与释放；按内存收敛主播放器缓冲上限（24/36 MB），消除全屏每秒无效重组，提升老款 Google TV 4K 播放流畅度\n4. 幽灵收藏修复：修复旧版收藏键未清理及备份恢复回写导致新导入频道误判已收藏的问题"
   },
   "assets": {
     "player-arm64-v8a": {
-      "name": "ZeroTV-player-1.1.13-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.13/ZeroTV-player-1.1.13-arm64-v8a-release.apk",
-      "size": 14702694
+      "name": "ZeroTV-player-1.1.14-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.14/ZeroTV-player-1.1.14-arm64-v8a-release.apk",
+      "size": 14735478
     },
     "player-armeabi-v7a": {
-      "name": "ZeroTV-player-1.1.13-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.13/ZeroTV-player-1.1.13-armeabi-v7a-release.apk",
-      "size": 14223594
+      "name": "ZeroTV-player-1.1.14-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.14/ZeroTV-player-1.1.14-armeabi-v7a-release.apk",
+      "size": 14256376
     },
     "live-arm64-v8a": {
-      "name": "ZeroTV-live-1.1.13-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.13/ZeroTV-live-1.1.13-arm64-v8a-release.apk",
-      "size": 14332237
+      "name": "ZeroTV-live-1.1.14-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.14/ZeroTV-live-1.1.14-arm64-v8a-release.apk",
+      "size": 14365013
     },
     "live-armeabi-v7a": {
-      "name": "ZeroTV-live-1.1.13-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.13/ZeroTV-live-1.1.13-armeabi-v7a-release.apk",
-      "size": 13853135
+      "name": "ZeroTV-live-1.1.14-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.14/ZeroTV-live-1.1.14-armeabi-v7a-release.apk",
+      "size": 13885905
     }
   }
 }
