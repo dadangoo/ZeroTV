@@ -1,32 +1,32 @@
 {
-  "version": "1.1.15",
-  "tag": "v1.1.15",
-  "published_at": "2026-12-30T15:16:55Z",
-  "notes": "ZeroTV v1.1.15：新增 Gemini Live 实时同声配音（零额外配额消耗，支持普通话/粤语、默认沉稳男声 Charon 等 5 档音色及原声平滑闪避）；优化 AI 字幕防滞后与整句攒句节奏；补齐 Android 6.0/7.x 直播 TLS 兼容与 M3U/TXT 内联请求头解析。",
+  "version": "1.1.16",
+  "tag": "v1.1.16",
+  "published_at": "2026-12-31T08:32:29Z",
+  "notes": "ZeroTV v1.1.16：重构 AI 字幕架构，开启无感不暂停并新增切台保持开启与内嵌字幕互斥切换；新增 MMT/TLV 4K/8K 直播流原生支持与 8K UHD 标识；增强老版本 Android 播放、低内存字幕流畅度及定制 TV 应用内升级兼容。",
   "notes_by_edition": {
-    "player": "1. Gemini Live 实时同声配音：复用已下发 24kHz PCM 译音流，零额外 API 请求与 Token 消耗；设置内联动开启后支持普通话/粤语（自动协商兼容代码）、5 档音色（默认沉稳男声 Charon、活力男声 Puck、清晰女声 Kore、自然女声 Zephyr、跟随原声克隆）与原声平滑闪避（0/20/35/50%）；底部栏启用时显示 AI字幕 · 配音\n2. AI 字幕防滞后与整句优化：收紧提前量自动校准上限并增加向上跳变防抖，延长尾静音保活至 1.44s，新增独立协程超时刷新与陈旧积压队列快进保护，同时保留完整自然句攒句门槛\n3. 老系统播放兼容与 M3U/TXT 内联头：针对 Android 6.0/7.x 启用直播媒体链路宽松 TLS 1.2 兼容并附带简洁错误诊断标签；解析器新增支持 URL|User-Agent=...&Referer=... 与 #EXTINF 内联 UA/Referer 属性",
-    "live": "1. Gemini Live 实时同声配音：复用已下发 24kHz PCM 译音流，零额外 API 请求与 Token 消耗；设置内联动开启后支持普通话/粤语（自动协商兼容代码）、5 档音色（默认沉稳男声 Charon、活力男声 Puck、清晰女声 Kore、自然女声 Zephyr、跟随原声克隆）与原声平滑闪避（0/20/35/50%）；底部栏启用时显示 AI字幕 · 配音\n2. AI 字幕防滞后与整句优化：收紧提前量自动校准上限并增加向上跳变防抖，延长尾静音保活至 1.44s，新增独立协程超时刷新与陈旧积压队列快进保护，同时保留完整自然句攒句门槛\n3. 老系统播放兼容与 M3U/TXT 内联头：针对 Android 6.0/7.x 启用直播媒体链路宽松 TLS 1.2 兼容并附带简洁错误诊断标签；解析器新增支持 URL|User-Agent=...&Referer=... 与 #EXTINF 内联 UA/Referer 属性"
+    "player": "1. AI 字幕架构重构与字幕互斥：开启 AI 字幕不再暂停画面或触发重连，改善单会话直播流卡顿；新增「切台保持开启」，有频道内嵌软字幕时支持弹窗单选互斥（默认屏蔽软字幕干扰）\n2. 原生支持 MMT/TLV 4K/8K 直播流：原生播放明文 4K/8K MMT 直播流并支持叠加 AI 字幕；新增 8K UHD 徽标，修正 10-bit 与 BT.2020 规格信息显示\n3. 老设备与高码率兼容加固：为 Android 6.0–9.0 补齐 TLS 1.3 支持；禁用视频软解回落，低内存（<=2.5GB）/4K/HDR 自动降级静态毛玻璃，扩容高码率缓冲并优化画面定格看门狗\n4. 应用内升级兼容增强：补充 Android 11+ 安装器可见性，针对 Android 6.0 与小米等定制 TV 固件提供多级安装回退\n5. 设置与视觉交互精简：AI 字幕与网络代理枚举/开关/样式改为选择即保存，接口与服务器地址保留显式保存与未保存提示；全局 Toast 与调节浮层统一升级为半透明轻透胶囊样式",
+    "live": "1. AI 字幕架构重构与字幕互斥：开启 AI 字幕不再暂停画面或触发重连，改善单会话直播流卡顿；新增「切台保持开启」，有频道内嵌软字幕时支持弹窗单选互斥（默认屏蔽软字幕干扰）\n2. 原生支持 MMT/TLV 4K/8K 直播流：原生播放明文 4K/8K MMT 直播流并支持叠加 AI 字幕；新增 8K UHD 徽标，修正 10-bit 与 BT.2020 规格信息显示\n3. 老设备与高码率兼容加固：为 Android 6.0–9.0 补齐 TLS 1.3 支持；禁用视频软解回落，低内存（<=2.5GB）/4K/HDR 自动降级静态毛玻璃，扩容高码率缓冲并优化画面定格看门狗\n4. 应用内升级兼容增强：补充 Android 11+ 安装器可见性，针对 Android 6.0 与小米等定制 TV 固件提供多级安装回退\n5. 设置与视觉交互精简：AI 字幕与网络代理枚举/开关/样式改为选择即保存，接口与服务器地址保留显式保存与未保存提示；全局 Toast 与调节浮层统一升级为半透明轻透胶囊样式"
   },
   "assets": {
     "player-arm64-v8a": {
-      "name": "ZeroTV-player-1.1.15-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.15/ZeroTV-player-1.1.15-arm64-v8a-release.apk",
-      "size": 14751856
+      "name": "ZeroTV-player-1.1.16-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-player-1.1.16-arm64-v8a-release.apk",
+      "size": 17816361
     },
     "player-armeabi-v7a": {
-      "name": "ZeroTV-player-1.1.15-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.15/ZeroTV-player-1.1.15-armeabi-v7a-release.apk",
-      "size": 14272758
+      "name": "ZeroTV-player-1.1.16-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-player-1.1.16-armeabi-v7a-release.apk",
+      "size": 16337836
     },
     "live-arm64-v8a": {
-      "name": "ZeroTV-live-1.1.15-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.15/ZeroTV-live-1.1.15-arm64-v8a-release.apk",
-      "size": 14381396
+      "name": "ZeroTV-live-1.1.16-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-live-1.1.16-arm64-v8a-release.apk",
+      "size": 17445894
     },
     "live-armeabi-v7a": {
-      "name": "ZeroTV-live-1.1.15-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.15/ZeroTV-live-1.1.15-armeabi-v7a-release.apk",
-      "size": 13902294
+      "name": "ZeroTV-live-1.1.16-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-live-1.1.16-armeabi-v7a-release.apk",
+      "size": 15967364
     }
   }
 }
