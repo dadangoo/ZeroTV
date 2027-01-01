@@ -1,32 +1,32 @@
 {
-  "version": "1.1.16",
-  "tag": "v1.1.16",
-  "published_at": "2026-12-31T08:32:29Z",
-  "notes": "ZeroTV v1.1.16：重构 AI 字幕架构，开启无感不暂停并新增切台保持开启与内嵌字幕互斥切换；新增 MMT/TLV 4K/8K 直播流原生支持与 8K UHD 标识；增强老版本 Android 播放、低内存字幕流畅度及定制 TV 应用内升级兼容。",
+  "version": "1.1.17",
+  "tag": "v1.1.17",
+  "published_at": "2027-01-01T11:08:00Z",
+  "notes": "ZeroTV v1.1.17：修复 4K Main 10/HDR10 误报硬件不支持、EPG 编辑页焦点闪退及 HLS 内嵌字幕切换报错；统一内嵌字幕底部居中样式与错误提示居中；校准低内存判定阈值，恢复 3GB/4GB 主流电视动态毛玻璃与 64 MB 缓冲；统一 Player 点播端提示浮层体验。",
   "notes_by_edition": {
-    "player": "1. AI 字幕架构重构与字幕互斥：开启 AI 字幕不再暂停画面或触发重连，改善单会话直播流卡顿；新增「切台保持开启」，有频道内嵌软字幕时支持弹窗单选互斥（默认屏蔽软字幕干扰）\n2. 原生支持 MMT/TLV 4K/8K 直播流：原生播放明文 4K/8K MMT 直播流并支持叠加 AI 字幕；新增 8K UHD 徽标，修正 10-bit 与 BT.2020 规格信息显示\n3. 老设备与高码率兼容加固：为 Android 6.0–9.0 补齐 TLS 1.3 支持；禁用视频软解回落，低内存（<=2.5GB）/4K/HDR 自动降级静态毛玻璃，扩容高码率缓冲并优化画面定格看门狗\n4. 应用内升级兼容增强：补充 Android 11+ 安装器可见性，针对 Android 6.0 与小米等定制 TV 固件提供多级安装回退\n5. 设置与视觉交互精简：AI 字幕与网络代理枚举/开关/样式改为选择即保存，接口与服务器地址保留显式保存与未保存提示；全局 Toast 与调节浮层统一升级为半透明轻透胶囊样式",
-    "live": "1. AI 字幕架构重构与字幕互斥：开启 AI 字幕不再暂停画面或触发重连，改善单会话直播流卡顿；新增「切台保持开启」，有频道内嵌软字幕时支持弹窗单选互斥（默认屏蔽软字幕干扰）\n2. 原生支持 MMT/TLV 4K/8K 直播流：原生播放明文 4K/8K MMT 直播流并支持叠加 AI 字幕；新增 8K UHD 徽标，修正 10-bit 与 BT.2020 规格信息显示\n3. 老设备与高码率兼容加固：为 Android 6.0–9.0 补齐 TLS 1.3 支持；禁用视频软解回落，低内存（<=2.5GB）/4K/HDR 自动降级静态毛玻璃，扩容高码率缓冲并优化画面定格看门狗\n4. 应用内升级兼容增强：补充 Android 11+ 安装器可见性，针对 Android 6.0 与小米等定制 TV 固件提供多级安装回退\n5. 设置与视觉交互精简：AI 字幕与网络代理枚举/开关/样式改为选择即保存，接口与服务器地址保留显式保存与未保存提示；全局 Toast 与调节浮层统一升级为半透明轻透胶囊样式"
+    "player": "1. 修复 4K Main 10 / HDR10 误报硬件不支持：优化视频硬解能力检测，解决部分海思、联发科电视误判停播问题，并为缺帧率 4K 流补设 60fps 运行率\n2. 修复内嵌软字幕切换报错与位置偏移：修复 HLS 外挂 WebVTT 字幕切换中断并增加异常恢复兜底，统一内嵌字幕（CEA-608 / WebVTT）为底部居中胶囊样式\n3. 修复 EPG 编辑页焦点切换闪退：解决「节目单管理」编辑子页方向键切换焦点崩溃问题\n4. 低内存判定校准与缓冲微调：移除 memoryClass 误判，恢复 3GB/4GB 主流电视 64 MB 缓冲上限与 1080p SDR 动态毛玻璃，微调直播缓冲窗口\n5. 提示浮层与对齐优化：统一并对齐点播与直播端的亮度/音量 HUD（正中淡入淡出）与通用 Toast（置顶居中避让顶栏），修复直播错误浮层多行文案不居中",
+    "live": "1. 修复 4K Main 10 / HDR10 误报硬件不支持：优化视频硬解能力检测，解决部分海思、联发科电视误判停播问题，并为缺帧率 4K 流补设 60fps 运行率\n2. 修复内嵌软字幕切换报错与位置偏移：修复 HLS 外挂 WebVTT 字幕切换中断并增加异常恢复兜底，统一内嵌字幕（CEA-608 / WebVTT）为底部居中胶囊样式\n3. 修复 EPG 编辑页焦点切换闪退：解决「节目单管理」编辑子页方向键切换焦点崩溃问题\n4. 低内存判定校准与缓冲微调：移除 memoryClass 误判，恢复 3GB/4GB 主流电视 64 MB 缓冲上限与 1080p SDR 动态毛玻璃，微调直播缓冲窗口\n5. 提示浮层对齐优化：修复直播错误浮层多行文案与按键提示不居中问题"
   },
   "assets": {
     "player-arm64-v8a": {
-      "name": "ZeroTV-player-1.1.16-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-player-1.1.16-arm64-v8a-release.apk",
-      "size": 17816361
+      "name": "ZeroTV-player-1.1.17-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.17/ZeroTV-player-1.1.17-arm64-v8a-release.apk",
+      "size": 17816370
     },
     "player-armeabi-v7a": {
-      "name": "ZeroTV-player-1.1.16-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-player-1.1.16-armeabi-v7a-release.apk",
-      "size": 16337836
+      "name": "ZeroTV-player-1.1.17-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.17/ZeroTV-player-1.1.17-armeabi-v7a-release.apk",
+      "size": 16337835
     },
     "live-arm64-v8a": {
-      "name": "ZeroTV-live-1.1.16-arm64-v8a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-live-1.1.16-arm64-v8a-release.apk",
-      "size": 17445894
+      "name": "ZeroTV-live-1.1.17-arm64-v8a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.17/ZeroTV-live-1.1.17-arm64-v8a-release.apk",
+      "size": 17445910
     },
     "live-armeabi-v7a": {
-      "name": "ZeroTV-live-1.1.16-armeabi-v7a-release.apk",
-      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.16/ZeroTV-live-1.1.16-armeabi-v7a-release.apk",
-      "size": 15967364
+      "name": "ZeroTV-live-1.1.17-armeabi-v7a-release.apk",
+      "url": "https://github.com/dadangoo/ZeroTV/releases/download/v1.1.17/ZeroTV-live-1.1.17-armeabi-v7a-release.apk",
+      "size": 15967381
     }
   }
 }
